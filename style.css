@@ -57,3 +57,9 @@ main{width:100%;min-width:0}#intro{position:relative;display:grid;grid-template-
 @media(min-width:701px){#intro .intro-controls{transform:translateY(-7%)}}
 @media(max-width:700px){main{padding:10px 12px;max-width:100vw}#intro{height:calc(100svh - 72px);min-height:480px;max-width:100%;overflow:clip;align-items:center}#intro .intro-art{width:100%;max-width:460px;align-self:center;transform:translateY(3%);order:0}#intro .intro-controls{width:min(78%,340px);padding:10px 8px;transform:translateY(-14%);background:radial-gradient(ellipse,#091b25fa 28%,#091b25e8 70%,#091b2500 100%)}#intro h1{font-size:clamp(21px,5.7vw,28px);margin-bottom:6px}#intro .intro-controls>p{font-size:12px;margin-bottom:9px}#intro form{gap:6px}#intro input[type=date]{height:40px}#intro fieldset label{font-size:13px;min-height:40px}#intro form .gold{font-size:14px;min-height:42px}#intro .local-time{bottom:-5%;font-size:15px}#intro .intro-traveler{height:clamp(55px,10svh,88px);bottom:1%}}
 @media(max-width:360px){#intro .intro-controls{width:86%}#intro h1{font-size:21px}}
+
+/* Entry screen size refinement */
+#intro h1{font-size:calc(clamp(25px,3vw,38px) - 2pt)}
+#intro .intro-traveler{height:clamp(83.2px,15.6svh,143px)}
+@media(max-width:700px){#intro h1{font-size:calc(clamp(21px,5.7vw,28px) - 2pt)}#intro .intro-traveler{height:clamp(71.5px,13svh,114.4px)}}
+@media(max-width:360px){#intro h1{font-size:calc(21px - 2pt)}}
