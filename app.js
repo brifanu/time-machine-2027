@@ -39,3 +39,5 @@ function refreshCards(){if(!date)return;cardCanvas($('cosmicCanvas'),true);cardC
 function saveCard(cosmic){let c=cosmic?$('cosmicCanvas'):$('wishCanvas');cardCanvas(c,cosmic);c.toBlob(blob=>{if(!blob)return;let a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=cosmic?'cosmic-age.png':'prediction-2027.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)},'image/png')}
 $('save').onclick=()=>saveCard(false);$('saveCosmic').onclick=()=>saveCard(true);
 document.fonts?.ready.then(()=>{if(date&&!$('cards').hidden)refreshCards()});
+
+document.querySelectorAll('#intro input[name="gender"]').forEach(input=>input.addEventListener('change',()=>{if(input.checked)$('introTraveler').src=input.value+'.webp'}));
