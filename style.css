@@ -38,7 +38,7 @@ h2{font:500 19px Manrope,sans-serif}
 /* Results */
 #results h1{font-size:clamp(28px,3.2vw,48px);margin:5px 0}#results .subtitle{margin:2px 0 5px}#results .gold{margin:5px auto;padding:10px 24px}#results #detail{margin:14px 0 3px}#results .note{margin:3px 0}
 .subtitle{margin:4px 0 10px}.stats{display:flex;max-width:900px;margin:5px auto}.stats>div{flex:1;padding:2px 8px;font-size:clamp(10px,1.3vw,16px)}.stats>div+div{border-left:1px solid var(--line)}.stats strong{display:block;color:var(--gold);font-size:clamp(23px,3.5vw,46px);font-weight:600;font-variant-numeric:tabular-nums}
-.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.25fr) minmax(0,1fr);align-items:center;gap:clamp(8px,2vw,24px);max-width:1350px;margin:auto}
+.scene{display:grid;grid-template-columns:minmax(0,260px) min(100%,max(240px,calc(100svh - 350px)),52svh) minmax(0,260px);justify-content:center;align-items:center;gap:clamp(8px,1vw,16px);max-width:1350px;margin:auto}
 .clockbox{position:relative;min-width:0;width:min(100%,max(240px,calc(100svh - 350px)),52svh);margin:auto;aspect-ratio:1}
 #clock{display:block;width:100%;height:100%;filter:drop-shadow(0 0 12px #ffc76e99)}
 .traveler,.traveler-photo{position:absolute;bottom:-4%;left:50%;transform:translateX(-50%);height:30%;width:auto;max-width:35%;object-fit:contain;pointer-events:none}
