@@ -63,3 +63,10 @@ main{width:100%;min-width:0}#intro{position:relative;display:grid;grid-template-
 #intro .intro-traveler{height:clamp(83.2px,15.6svh,143px)}
 @media(max-width:700px){#intro h1{font-size:calc(clamp(21px,5.7vw,28px) - 2pt)}#intro .intro-traveler{height:clamp(71.5px,13svh,114.4px)}}
 @media(max-width:360px){#intro h1{font-size:calc(21px - 2pt)}}
+
+/* Traveler scale relative to dial; avoid overlapping digital time. */
+#intro{--dial-size:min(78vw,calc(100svh - 108px),790px)}
+#intro .intro-art{width:var(--dial-size)}
+#intro .intro-traveler{height:calc(var(--dial-size) * .25);max-height:none;max-width:none;bottom:0;z-index:6}
+#intro .local-time{display:none}
+@media(max-width:700px){#intro{--dial-size:min(calc(100vw - 24px),460px)}#intro .intro-traveler{height:calc(var(--dial-size) * .25);bottom:1%}}
